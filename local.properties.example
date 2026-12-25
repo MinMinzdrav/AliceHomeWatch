@@ -1,0 +1,3 @@
+# Скопируй эту строку в local.properties (файл создаёт Android Studio) и вставь свой токен.
+# Без кавычек и пробелов. Файл local.properties в GitHub НЕ попадает.
+YANDEX_TOKEN=y0_сюда_свой_токен

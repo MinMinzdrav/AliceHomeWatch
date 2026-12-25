@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Дом</string>
+    <string name="tile_favorites">Избранное</string>
+</resources>
